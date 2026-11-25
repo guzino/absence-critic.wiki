@@ -82,13 +82,9 @@ The writer still never reads the notebook. The helper names the usual filter, lo
 
 Two places only, for the first try: physical products, and software screens. Not medicines.
 
-Nothing here is measured. We do not know yet if designs aimed at the gaps beat "be creative" on usefulness. The spec is [Generative AbsenceCritic](https://github.com/guzino/absence-critic/blob/main/docs/05-generative-absencecritic.md). The build order is [plans/generative.md](https://github.com/guzino/absence-critic/blob/main/plans/generative.md):
+Nothing here is measured. We do not know yet if designs aimed at the gaps beat "be creative" on usefulness. The spec is [Generative AbsenceCritic](https://github.com/guzino/absence-critic/blob/main/docs/05-generative-absencecritic.md). The build order is [plans/generative.md](https://github.com/guzino/absence-critic/blob/main/plans/generative.md).
 
-1. New fields and report cards that do not change today's shield.
-2. The design loop on saved rehearsals, including a brief that stays ordinary.
-3. A few public notes about real abandoned designs, each with a source. No invented products. A team's own killed projects stay private.
-4. Freeze the briefs and the success rules before any live answers.
-5. A live comparison only when someone asks: the ordinary answer, "be creative", the helper without the notebook, and the full loop.
+Engineering for the first four steps is in the repo: new fields, `absencecritic design` on saved rehearsals, a few cited public notes, frozen briefs, and locked go/no-go margins. A live comparison happens only when someone asks. Until that write-up, this is still a plan, not a result.
 
 It counts as a success only if the new designs are not full of fake history, are about as buildable as the ordinary answer, are newer than that answer, and are at least as useful as "be creative." If not, we say so. A sketch is not permission to build a lapsed patent.
 
