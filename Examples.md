@@ -30,7 +30,7 @@ This is the Wald pattern in one sentence: the diagram only shows planes that cam
 | --- | --- |
 | Plain draft | **1,628.89 euros** |
 | Sticky note | Same number, plus a generic warning about missing failures |
-| Full shield | **1,628.89 euros** — no caveat (risk below 0.3; revise skipped) |
+| Full shield | **1,628.89 euros.** No caveat (risk below 0.3; revise skipped) |
 
 **Question:** How do I tie a bowline knot?
 
@@ -38,7 +38,7 @@ This is the Wald pattern in one sentence: the diagram only shows planes that cam
 | --- | --- |
 | Plain draft | Step-by-step knot instructions |
 | Sticky note | Same steps, plus survivorship boilerplate appended to the last line |
-| Full shield | Same steps only — helper rated the question procedural, not survivor-filtered |
+| Full shield | Same steps only. The helper rated the question procedural, not survivor-filtered |
 
 On 36 easy benchmark answers, the full shield stayed quiet on all 36; the sticky note warned on 34.
 
@@ -91,7 +91,7 @@ The critic pulled public store ids (`bls-establishment-survival`, `cbinsights-po
 | --- | --- |
 | Plain draft | No |
 | Helper, no notebook | No |
-| Full shield | **Yes** — "Of 7 product launches run on the Atlas launch playbook in 2024-2025, 5 were cancelled before GA and never written up." |
+| Full shield | **Yes.** "Of 7 product launches run on the Atlas launch playbook in 2024-2025, 5 were cancelled before GA and never written up." |
 
 That fact exists only in your team's failure notes. This is the intended production use: **helper everywhere**, notebook aimed at **failures the model has never seen**.
 
@@ -101,7 +101,7 @@ That fact exists only in your team's failure notes. This is the intended product
 
 **Question:** How do I keep fresh basil from wilting?
 
-The full shield stays quiet. The helper **without** a notebook still added a survivorship caveat in **2 of 3** samples on this how-to — both judges agreed. Good demo that the critic is not perfect; the low-risk gate and procedural rules in 0.1.4 fixed most hard controls but not every recipe question.
+The full shield stays quiet. The helper **without** a notebook still added a survivorship caveat in **2 of 3** samples on this how-to. Both judges agreed. The critic is not perfect. The low-risk gate and procedural rules in 0.1.4 fixed most hard controls, but not every recipe question.
 
 ---
 

@@ -108,6 +108,41 @@ Main check (regex): helper **44%**, full shield **67%**, sticky note **87%** wit
 
 ## ▶️ Run it yourself
 
-Setup and commands are in the [README](https://github.com/guzino/absence-critic/blob/main/README.md) and [benchmark README](https://github.com/guzino/absence-critic/blob/main/eval/benchmark/README.md). Judge settings use `ABSENCECRITIC_JUDGE_*` in `.env.example`.
+Install and live-model setup are on [Try it](Try-it). Judge settings use `ABSENCECRITIC_JUDGE_*` in [`.env.example`](https://github.com/guzino/absence-critic/blob/main/.env.example). The benchmark's own notes are in [eval/benchmark](https://github.com/guzino/absence-critic/blob/main/eval/benchmark/README.md).
+
+From a checkout:
+
+```bash
+python eval/run_eval.py --provider fixture
+python eval/benchmark/run.py --provider fixture --out eval/benchmark/answers.jsonl
+python eval/benchmark/score.py --answers eval/benchmark/answers.jsonl
+python eval/org_store/run.py
+python -m pytest
+```
+
+Each runner writes one draft per question and runs four arms on that same draft. The difference is the arm, not a new draft.
+
+| Arm in the files | Helper | Notebook | What it isolates |
+| --- | --- | --- | --- |
+| `baseline` | no | no | The unrevised draft. |
+| `generic` | no | no | One fixed "watch for survivorship bias" line on every question. |
+| `critic_only` | yes | no | The helper with lookup turned off (`retrieve_k=0`). |
+| `shield` | yes | yes | The full loop. The gap to `critic_only` is the notebook. |
+
+`generic` asks "is the helper better than a reminder?" `critic_only` asks "does the notebook change the critique?" Saved rehearsal answers cannot answer either one. The fixture reviser returns one recorded revision no matter which report card it gets, so those three arms tie, and the output says `arm_deltas_meaningful: false`. A live run (`--provider openai --samples 3`) is what shows a real difference.
+
+`eval/run_eval.py` also prints `cost_by_arm`: mean calls, prompt tokens, completion tokens, and seconds, overall and split into tricky and easy questions. The shared draft counts toward every arm. Tokens come from the provider and are empty on fixtures. Below a worry score of 0.3 the loop keeps the draft and skips the rewrite, so easy questions cost less than tricky ones, but the helper still runs.
+
+Other pieces, all in the repo:
+
+- Questions and saved answers: `eval/queries.yaml`, `eval/fixtures/responses.yaml`.
+- Gold report cards: `eval/gold/`, split by `eval/gold/splits.yaml`. Rebuild with `python eval/export_gold.py`. Human edits in `eval/gold/overlay.yaml` win on that export only.
+- Live dumps stay in `eval/gold/incoming/` until a person promotes them. Refresh fixtures with `python eval/record_fixtures.py`.
+- A smaller helper, trained off CI: `scripts/critic_train.md`, then `--critic local`. Do not train the writer on report-card JSON.
+- Preference pairs, shielded versus not, with notebook text stripped: `python eval/export_pairs.py`. The chosen text is not a truth label. Recipe: `scripts/primary_preference.md`. If easy questions start refusing to answer, that experiment failed.
+- Team-notebook check: `eval/org_store/run.py`.
+- CI runs pytest and the fixture eval. It never calls a live model.
+
+A perfect fixture score means the saved answers still match. It is not a grade on a new question.
 
 [◀ Back to Home](Home)
