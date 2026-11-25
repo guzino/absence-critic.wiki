@@ -1,17 +1,17 @@
-**AbsenceCritic**
+<p align="center">
+  <strong>🛡️ AbsenceCritic</strong><br>
+  <sub>A second reader for chatbots.<br>It looks for the winners-only mistake.</sub>
+</p>
 
-A second reader for chatbots.
-It looks for the winners-only mistake.
+🏠 [Home](Home)
 
-[Home](Home)
+🔁 [How it works](How-it-works)
 
-[How it works](How-it-works)
+▶️ [Try it](Try-it)
 
-[Try it](Try-it)
+📖 [Words](Words)
 
-[Words](Words)
-
-[What comes next](What-comes-next)
+🗺️ [What comes next](What-comes-next)
 
 ---
 

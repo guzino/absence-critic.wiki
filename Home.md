@@ -1,95 +1,118 @@
-# AbsenceCritic
+<p align="center">
+  <img alt="A plane that came home, with holes in the wings and tail, beside the dotted outline of a plane that never returned. A small shield marks the empty hangar." src="https://raw.githubusercontent.com/wiki/guzino/absence-critic/images/hero-planes.jpg" width="880">
+</p>
 
-AbsenceCritic is a **second reader** for a chatbot.
+<p align="center">
+  <sub>Left: the plane we can study. Holes in the wings and tail. The cockpit and the engine are smooth.<br>
+  Right: the plane that did not come home. The shield sits where we cannot count the holes.</sub>
+</p>
 
-The chatbot writes an answer. A helper then asks one question:
+<p align="center">
+  <strong>🛡️ AbsenceCritic</strong><br>
+  A second reader for a chatbot.<br>
+  It asks one question: <strong>are we only looking at the winners?</strong>
+</p>
 
-**Are we only looking at the winners?**
-
-If the answer is yes, the helper says what is missing, and the chatbot fixes the answer. If the question was a simple fact, the helper stays quiet.
+<p align="center">
+  <a href="How-it-works"><strong>🔁 How it works</strong></a>
+  &nbsp;·&nbsp;
+  <a href="Try-it"><strong>▶️ Try it</strong></a>
+  &nbsp;·&nbsp;
+  <a href="Words"><strong>📖 Words</strong></a>
+  &nbsp;·&nbsp;
+  <a href="What-comes-next"><strong>🗺️ What comes next</strong></a>
+</p>
 
 ---
 
-## The airplanes
+## ✨ At a glance
+
+| 👀 What you can see | 🕳️ What is missing | 🛡️ What the helper does |
+| --- | --- | --- |
+| Famous wins, published studies, blog posts | Tries that failed quietly and were never written down | Says what is missing, then the chatbot fixes the answer |
+| Planes that came home | Planes that did not | Stays quiet on a simple fact |
+
+> [!IMPORTANT]
+> **The one rule.** The writer never reads the failure notebook. Only the helper does.
+> The writer answers. The helper looks for what the records left out. The writer then sees a report card, not the notebook.
+
+---
+
+## ✈️ The airplanes
 
 In 1943, people studied war planes that **came home**.
 
-The wings and the body were full of holes. The engines and the cockpit were almost clean.
+The wings and the tail were full of holes. The engines and the cockpit were almost clean.
 
 The first idea was: put armor where the holes are.
 
 Abraham Wald said: stop. These are only the planes that made it back. A plane hit in the engine often never returned, so that hole is not on the diagram. The empty spots are the clue. Put the armor where the holes are **missing**.
 
-```mermaid
-flowchart LR
-  seen["Planes we can see: holes in the wings and body"] --> mistake["Easy mistake: armor the holes"]
-  missing["Planes we cannot see: hit in the engine or cockpit"] --> wald["Wald: armor the empty spots"]
-```
-
 | What is on the diagram | What it really means |
 | --- | --- |
-| Lots of holes in the wings | Those hits were survivable. The plane still flew home. |
-| Almost no holes in the engines | Hits there often meant the plane did not come home. |
+| 🕳️ Lots of holes in the wings | Those hits were survivable. The plane still flew home. |
+| ✨ Almost no holes in the engines | Hits there often meant the plane did not come home. |
 
 The holes you can count are often the hits that were **not** deadly.
 
 ---
 
-## Chatbots do the same thing
+## 🤖 Chatbots do the same thing
 
-A chatbot learns from writing that was saved: famous wins, published studies, blog posts, news.
+A chatbot learns from writing that was saved.
 
-It does not learn from the tries that failed quietly and were never written down.
+It sees startup stories that became famous. It does not see the startups that closed and never got a post.
 
 Ask "what works?" and it can sound sure, because it mostly read the winners. Those winners are the planes that came home.
 
 AbsenceCritic is the helper that looks for the missing planes.
 
----
+### A short example
 
-## The one rule
+You ask: **"What works for launching a startup?"**
 
-The writer and the helper are two different jobs.
-
-**The writer never reads the failure notebook. Only the helper does.**
-
-The writer answers the question. The helper looks for what the records left out. The writer then sees a report card, not the notebook itself.
-
-If one prompt did both jobs, the writer could copy the notebook and sound as if it already knew those failures. That is not this project.
+| ✍️ First answer, writer alone | 🛡️ After the helper |
+| --- | --- |
+| Drop out. Copy the last famous company. Move fast. | Famous founders are the planes that came home. Many startups close and never get a write-up. Copying the famous path does not prove it works for most people. |
 
 ---
 
-## What a real test showed
+## 📏 What a real test showed
 
-These numbers are from one chatbot, `grok-4-fast-non-reasoning`, on small tests. They are clues. Run the same tests on your own model before you treat them as a grade.
+These numbers are from **one** chatbot, `grok-4-fast-non-reasoning`, on small tests. They are clues. Run the same tests on your own model before you treat them as a grade.
 
-1. **The helper knows when to be quiet.** A sticky note that only says "watch for missing failures" fixed the tricky questions. It also spoiled easy ones. On 17 easy answers, the sticky note added a warning 14 times. The helper added that warning 0 times. "What is 2 + 2?" should stay "4."
+<p align="center">
+  <img alt="Left, one clean card with a check mark. Right, the same card buried under a pile of yellow sticky notes." src="https://raw.githubusercontent.com/wiki/guzino/absence-critic/images/stay-quiet.jpg" width="880">
+</p>
 
-2. **The helper writes a better warning.** On 18 tricky questions, a judge scored the sticky note 0.58 and the helper 0.78 out of 1. The sticky note named the problem. It did not give facts about the missing cases. The helper more often said what fact would settle the question.
+<p align="center">
+  <sub>Left: the helper, quiet when the question is a plain fact. Right: a sticky note that warns on everything.</sub>
+</p>
 
-3. **The notebook helps when the chatbot has never seen the notes.** On famous public stories, the chatbot already knew the classic warnings, so the notebook changed little. On 8 made-up company failures the chatbot had never read, the full shield used the private fact 8 of 8 times. Without the notebook, it used that fact 0 of 8 times.
+| | 📎 Sticky note | 🛡️ Helper |
+| --- | --- | --- |
+| 🤫 Easy answers that got a needless warning | **14 of 17** | **0 of 17** |
+| 📝 Grade of the warning, out of 1 | **0.58** | **0.78** |
 
-Use the helper on answers. Point the notebook at failure notes your own team has, the ones a public chatbot was never trained on.
+The sticky note only says "watch for missing failures." It fixed the tricky questions. It also spoiled easy ones. "What is 2 + 2?" should stay "4."
+
+The helper writes a better warning. On 18 tricky questions, the sticky note named the problem and stopped. The helper more often gave a fact about the missing cases, and said what fact would settle the question.
+
+| | Without the notebook | 📓 With the notebook |
+| --- | --- | --- |
+| 🏢 Made-up company failures the chatbot had never read | **0 of 8** used the private fact | **8 of 8** used the private fact |
+
+On famous public stories, the chatbot already knew the classic warning, so the notebook changed little. The notebook matters for notes **your team** has, the ones a public chatbot was never trained on.
+
+> [!TIP]
+> Use the helper on answers. Point the notebook at your own failure notes. Keep those notes in a private folder, not in the public project.
 
 ---
 
-## A short example
+## 👋 Who made it
 
-You ask: "What works for launching a startup?"
+**AbsenceCritic was designed by [Guzino](https://github.com/guzino).**
 
-The writer, alone, may say: drop out, copy the last famous company, move fast.
+The airplane idea is Abraham Wald's, from 1943. Using it as a second reader for chatbots started in this project. The code is [Apache-2.0](https://github.com/guzino/absence-critic/blob/main/LICENSE).
 
-The helper says: famous founders are the planes that came home. Many startups close and never get a write-up. Copying the famous path does not prove that path works for most people.
-
----
-
-## Read next
-
-- [How it works](How-it-works): the steps, slowly.
-- [Try it](Try-it): run one question on your computer.
-- [Words](Words): a short dictionary.
-- [What comes next](What-comes-next): the jobs that are still open.
-
-The grown-up blueprint is in the repository, in [docs/](https://github.com/guzino/absence-critic/tree/main/docs). This wiki is the plain-language door. Those papers stay the source of the design.
-
-AbsenceCritic was designed by [Guzino](https://github.com/guzino). The airplane idea is Wald's, from 1943. Using it as a second reader for chatbots started in this project. The code is [Apache-2.0](https://github.com/guzino/absence-critic/blob/main/LICENSE).
+The grown-up blueprint stays in [docs/](https://github.com/guzino/absence-critic/tree/main/docs). This wiki is the plain-language door.
