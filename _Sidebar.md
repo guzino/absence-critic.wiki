@@ -1,6 +1,6 @@
 <p align="center">
   <strong>🛡️ AbsenceCritic</strong><br>
-  <sub>A second reader for chatbots.<br>It looks for the winners-only mistake.</sub>
+  <sub>A second brain for language models.<br>It looks for the winners-only mistake.</sub>
 </p>
 
 🏠 [Home](Home)

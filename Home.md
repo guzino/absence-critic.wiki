@@ -9,8 +9,10 @@
 
 <p align="center">
   <strong>🛡️ AbsenceCritic</strong><br>
-  A second reader for a chatbot.<br>
-  It asks one question: <strong>are we only looking at the winners?</strong>
+  A second brain for language models.<br>
+  <strong>A model trained only on the planes that returned will correctly learn the distribution of survivable damage.</strong><br>
+  Robustness requires an explicit process that reasons about the planes that did not return. That process is AbsenceCritic.<br>
+  <sub>In plain words: are we only looking at the winners?</sub>
 </p>
 
 <p align="center">
@@ -31,7 +33,7 @@
 
 | 👀 What you can see | 🕳️ What is missing | 🛡️ What the helper does |
 | --- | --- | --- |
-| Famous wins, published studies, blog posts | Tries that failed quietly and were never written down | Says what is missing, then the chatbot fixes the answer |
+| Famous wins, published studies, blog posts | Tries that failed quietly and were never written down | Says what is missing, then the model fixes the answer |
 | Planes that came home | Planes that did not | Stays quiet on a simple fact |
 
 > [!IMPORTANT]
@@ -59,15 +61,15 @@ The holes you can count are often the hits that were **not** deadly.
 
 ---
 
-## 🤖 Chatbots do the same thing
+## 🤖 Language models do the same thing
 
-A chatbot learns from writing that was saved.
+A language model learns from writing that was saved. A chat window is one place you see that.
 
 It sees startup stories that became famous. It does not see the startups that closed and never got a post.
 
 Ask "what works?" and it can sound sure, because it mostly read the winners. Those winners are the planes that came home.
 
-AbsenceCritic is the helper that looks for the missing planes.
+AbsenceCritic is the second brain that looks for the missing planes. These pages also call it the helper.
 
 ### A short example
 
@@ -115,6 +117,6 @@ On famous public stories, the chatbot already knew the classic warning, so the n
 
 **AbsenceCritic was designed by [Guzino](https://github.com/guzino).**
 
-The airplane idea is Abraham Wald's, from 1943. Using it as a second reader for chatbots started in this project. The code is [Apache-2.0](https://github.com/guzino/absence-critic/blob/main/LICENSE).
+The airplane idea is Abraham Wald's, from 1943. Using it as a second brain for language models started in this project. The code is [Apache-2.0](https://github.com/guzino/absence-critic/blob/main/LICENSE).
 
 The grown-up blueprint stays in [docs/](https://github.com/guzino/absence-critic/tree/main/docs). This wiki is the plain-language door.

@@ -20,9 +20,10 @@ Short meanings. The longer versions live in the design papers under `docs/`.
 | Word | Meaning |
 | --- | --- |
 | **Wald** | Abraham Wald, the mathematician in the airplane story (1943). In this project it also names the method: look for the holes that are not on the diagram. |
+| **Second brain** | The shield itself. A separate module whose job is the evidence the model never saw. The plain name on these pages is "helper." |
 | **Shield** | The whole check: helper, notebook, report card, and a fix when the worry is high enough. Turn it off with `--no-shield`. |
-| **Writer** | The chatbot that writes the first answer and, if needed, the fixed answer. It never reads the notebook. |
-| **Helper, or critic** | The second reader. It may read the notebook. It must return a report card, not a loose paragraph. |
+| **Writer** | The language model that writes the first answer and, if needed, the fixed answer. These pages also call it the writer. It never reads the notebook. |
+| **Helper, or critic** | The second brain. It may read the notebook. It must return a report card, not a loose paragraph. |
 | **Report card, or Critique** | The form the helper fills out. It includes a worry score and what to change. If the form is invalid, the run stops. |
 | **Worry score** | A number from 0 to 1 (`survivorship_risk`). Under 0.3, the first answer stays and the fixer is not called. |
 
