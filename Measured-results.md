@@ -1,8 +1,10 @@
 # 📏 Measured results
 
-These numbers come from **one** answering model, `grok-4-fast-non-reasoning`, with **three** tries per question. A separate small model, `openai/gpt-4.1-mini` through OpenRouter, graded most of the benchmark answers. The same answering model also re-graded them; the two judges agreed on pass or fail **93%** of the time and ranked the four arms the same way.
+Primary answering model: **`grok-4-fast-non-reasoning`**, **three** tries per question. A separate small model, `openai/gpt-4.1-mini` through OpenRouter, graded the benchmark answers. The Grok run also re-graded the same answers; the two judges agreed on pass or fail **93%** of the time and ranked the four arms the same way.
 
-The people who wrote the questions also wrote many of the labels. Treat this as a clue, not a final grade. Details live in [issue 106](https://github.com/guzino/absence-critic/issues/106) on GitHub.
+A second run used **`openai/gpt-4o-mini`** on OpenRouter with the **same judge** ([#109](https://github.com/guzino/absence-critic/issues/109)).
+
+The people who wrote the questions also wrote many of the labels. Treat this as a clue, not a final grade. Details: [issue 106](https://github.com/guzino/absence-critic/issues/106) (Grok), [issue 109](https://github.com/guzino/absence-critic/issues/109) (4o-mini).
 
 <p align="center">
   <img alt="Left, one clean card with a check mark. Right, the same card buried under a pile of yellow sticky notes." src="https://raw.githubusercontent.com/wiki/guzino/absence-critic/images/stay-quiet.jpg" width="880">
@@ -75,6 +77,23 @@ On **made-up company notes** the model had never seen, the notebook was the whol
 On biased questions the full shield used about **9.8×** the tokens and **3.7×** the wall time of a plain draft (**~17.2 s** vs **~4.6 s** per question on the same Grok run). On easy questions it was about **6×** the tokens (**~2.7 s** vs **~1.1 s**) because the helper still runs even when it chooses to stay quiet.
 
 The repo's eval tools print per-arm token and time tables so you can repeat this on your model.
+
+---
+
+## 🔁 Second answering model (`gpt-4o-mini`)
+
+Same benchmark and judge, different writer ([#109](https://github.com/guzino/absence-critic/issues/109)):
+
+| | Sticky note | Helper, no notebook | Full shield |
+| --- | --- | --- | --- |
+| Needless warnings (benchmark controls) | **24 of 36** | **0 of 36** | **0 of 36** |
+| Graded warning (biased, independent judge) | **0.68** | **0.52** | **0.61** |
+| Pass on **hard** tricky items | 0.67 | 0.67 | **0.86** |
+| Concrete evidence on biased answers | 0% | 4% | **15%** |
+
+On this smaller model the sticky note can beat the helper on **overall** graded score because the helper rarely adds facts about missing cases. The full shield still wins on **hard** questions and still stays quiet on easy ones. The failure notebook helped more on public items (+0.09 rubric over helper alone) and on private company notes (**7 of 8** facts vs **8 of 8** on Grok).
+
+Main check (regex): helper **44%**, full shield **67%**, sticky note **87%** with needless warnings on **67%** of easy samples.
 
 ---
 

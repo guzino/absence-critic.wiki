@@ -98,7 +98,7 @@ These numbers are from **one** chatbot, `grok-4-fast-non-reasoning`, on small te
 
 The sticky note only says "watch for missing failures." It fixed tricky questions and spoiled plain ones. "What is 2 + 2?" should stay "4."
 
-The helper writes a better warning: on biased answers, concrete evidence about missing cases landed **6%** (sticky note) versus **45%** (helper alone) and **54%** (full shield), graded by a **separate** small model. Details on **[Measured results](Measured-results)**.
+The helper writes a better warning: on biased answers, concrete evidence about missing cases landed **6%** (sticky note) versus **45%** (helper alone) and **54%** (full shield), graded by a **separate** small model. A second run on **`gpt-4o-mini`** shows the same quiet-on-controls behavior; weaker models need the helper more but write fewer facts. Details on **[Measured results](Measured-results)**.
 
 | | Without the notebook | 📓 With the notebook |
 | --- | --- | --- |

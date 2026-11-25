@@ -28,7 +28,7 @@ A graded scorecard already exists. On one model it separated them: sticky note *
 Still open:
 
 - **Someone else marks the answers.** A separate small model now grades benchmark runs ([Measured results](Measured-results)); labels are still mostly the authors'. Full independence is [issue 40](https://github.com/guzino/absence-critic/issues/40).
-- **Hard questions, more than one chatbot.** Some questions hide the trap in the wording. Run those live, on more than one model. Publish the graded scores, and publish how often a plain question gets a needless warning.
+- **Hard questions, more than one chatbot.** Done for **`grok-4-fast-non-reasoning`** and **`openai/gpt-4o-mini`** ([Measured results](Measured-results), [issue 109](https://github.com/guzino/absence-critic/issues/109)). Still want a **local / open-weight** answering model.
 - **Say the sample size.** A clue from one model is fine if it is labeled as a clue.
 
 The saved rehearsal (the fixture run that scores 15 out of 15) stays a "the program still runs" check. Do not cite it as the result.
