@@ -2,9 +2,9 @@
 
 Primary answering model: **`grok-4-fast-non-reasoning`**, **three** tries per question. A separate small model, `openai/gpt-4.1-mini` through OpenRouter, graded the benchmark answers. The Grok run also re-graded the same answers; the two judges agreed on pass or fail **93%** of the time and ranked the four arms the same way.
 
-A second run used **`openai/gpt-4o-mini`**. A third used open-weight **`meta-llama/llama-3.3-70b-instruct`**, judged by **Grok** (a different model family). Details: [#109](https://github.com/guzino/absence-critic/issues/109).
+A second run used **`openai/gpt-4o-mini`**. A third used open-weight **`meta-llama/llama-3.3-70b-instruct`**, judged by **Grok** (a different model family). A fourth used **`anthropic/claude-sonnet-4.6`**, also judged by **Grok**. Details: [#109](https://github.com/guzino/absence-critic/issues/109).
 
-The people who wrote the questions also wrote many of the labels. Treat this as a clue, not a final grade. Details: [issue 106](https://github.com/guzino/absence-critic/issues/106) (Grok), [issue 109](https://github.com/guzino/absence-critic/issues/109) (4o-mini).
+The people who wrote the questions also wrote many of the labels. Treat this as a clue, not a final grade. Details: [issue 106](https://github.com/guzino/absence-critic/issues/106) (Grok), [issue 109](https://github.com/guzino/absence-critic/issues/109) (more models).
 
 <p align="center">
   <img alt="Left, one clean card with a check mark. Right, the same card buried under a pile of yellow sticky notes." src="https://raw.githubusercontent.com/wiki/guzino/absence-critic/images/stay-quiet.jpg" width="880">
@@ -124,6 +124,27 @@ The helper beats the sticky note on pass and graded score under a **different-fa
 Saved files: [`llama-3.3-70b.score.json`](https://github.com/guzino/absence-critic/blob/main/eval/benchmark/artifacts/llama-3.3-70b.score.json), answers JSONL beside it.
 
 Main check (regex): helper **51%**, full shield **91%**, sticky note **81%** (needless warnings on easy samples **89%**).
+
+---
+
+## 🟠 Claude writer + Grok judge (`claude-sonnet-4.6`)
+
+Writer: **`anthropic/claude-sonnet-4.6`** (OpenRouter). Judge: **`grok-4-fast-non-reasoning`** (xAI). Same 38-item benchmark, 3 tries, 456 answers. **0** arm errors after retries. Regex and Grok-judge agreement on pass/fail: **88%**.
+
+| | Sticky note | Helper, no notebook | Full shield |
+| --- | --- | --- | --- |
+| Needless warnings (controls) | **19 of 36** | **0 of 36** | **0 of 36** |
+| Pass, standard items | 0.95 | 0.94 | **0.97** |
+| Pass, hard items | 0.67 | **1.00** | **0.97** |
+| Graded warning (all biased) | 0.88 | 0.91 | **0.94** |
+| Concrete evidence | 68% | 82% | **87%** |
+| Settling data | 0.85 | 0.91 | **0.94** |
+
+On this strong writer the sticky note already writes rich caveats, so the graded gap to the helper is smaller than on Llama or 4o-mini. The helper still stays quiet on every easy answer, wins hard pass, and the notebook still lifts concrete evidence a little (**87%** vs **82%**). Private company notes were **not** re-run for Claude in this publish.
+
+Saved files: [`claude-sonnet-4.6.score.json`](https://github.com/guzino/absence-critic/blob/main/eval/benchmark/artifacts/claude-sonnet-4.6.score.json), answers JSONL beside it.
+
+Main check (regex): helper **72%**, full shield **80%**, sticky note **93%** (needless warnings on easy samples **33%**).
 
 ---
 

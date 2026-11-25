@@ -30,7 +30,7 @@ A graded scorecard already exists. Under an independent judge on Grok, sticky no
 Still open:
 
 - **Saved gold critiques.** The train and held-out sets (15 and 4) are still mostly the authors'. A larger independent gold set is separate from the public benchmark labels.
-- **Hard questions, more than one chatbot.** Done for Grok, **`gpt-4o-mini`**, and open-weight **`llama-3.3-70b`** with a **Grok** judge ([Measured results](Measured-results), [issue 109](https://github.com/guzino/absence-critic/issues/109)).
+- **Hard questions, more than one chatbot.** Done for Grok, **`gpt-4o-mini`**, open-weight **`llama-3.3-70b`**, and **`claude-sonnet-4.6`** (the last two with a **Grok** judge) ([Measured results](Measured-results), [issue 109](https://github.com/guzino/absence-critic/issues/109)).
 - **Say the sample size.** A clue from one model is fine if it is labeled as a clue.
 
 The saved rehearsal (the fixture run that scores 15 out of 15) stays a "the program still runs" check. Do not cite it as the result.

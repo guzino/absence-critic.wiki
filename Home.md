@@ -83,7 +83,7 @@ You ask: **"What works for launching a startup?"**
 
 ## 📏 What a real test showed
 
-These numbers are from live tests on **`grok-4-fast-non-reasoning`**, with a second answering model **`gpt-4o-mini`**. They are clues. Run the same tests on your own model before you treat them as a grade. The full tables, independent judge, and hard questions live on **[Measured results](Measured-results)**.
+These numbers are from live tests on **`grok-4-fast-non-reasoning`**, with more answering models including **`gpt-4o-mini`**, **Llama 3.3**, and **Claude Sonnet 4.6**. They are clues. Run the same tests on your own model before you treat them as a grade. The full tables, independent judge, and hard questions live on **[Measured results](Measured-results)**.
 
 <p align="center">
   <img alt="Left, one clean card with a check mark. Right, the same card buried under a pile of yellow sticky notes." src="https://raw.githubusercontent.com/wiki/guzino/absence-critic/images/stay-quiet.jpg" width="880">
@@ -100,7 +100,7 @@ These numbers are from live tests on **`grok-4-fast-non-reasoning`**, with a sec
 
 The sticky note only says "watch for missing failures." It fixed tricky questions and spoiled plain ones. "What is 2 + 2?" should stay "4."
 
-The helper writes a better warning: on biased answers, concrete evidence about missing cases landed **6%** (sticky note) versus **45%** (helper alone) and **54%** (full shield), graded by a **separate** small model. A second run on **`gpt-4o-mini`** shows the same quiet-on-controls behavior; weaker models need the helper more but write fewer facts. Details on **[Measured results](Measured-results)**.
+The helper writes a better warning: on biased answers, concrete evidence about missing cases landed **6%** (sticky note) versus **45%** (helper alone) and **54%** (full shield), graded by a **separate** small model. Later runs on **`gpt-4o-mini`**, **Llama**, and **Claude** keep the quiet-on-controls story; weaker models need the helper more but write fewer facts, while a strong writer already writes rich sticky notes. Details on **[Measured results](Measured-results)**.
 
 | | Without the notebook | 📓 With the notebook |
 | --- | --- | --- |
