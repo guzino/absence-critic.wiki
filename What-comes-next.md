@@ -13,7 +13,7 @@ The original build plan is [docs/04](https://github.com/guzino/absence-critic/bl
 | ⭐ A fair scorecard | 🤖 A smaller helper, still behind the gate | 🔒 Your team's own notes | 🔍 Smarter search |
 
 > [!NOTE]
-> The shield already runs. Version **0.1.4** is on PyPI. A **benchmark scorecard with an independent judge** is published on the wiki; **independent human labels** are still open ([#40](https://github.com/guzino/absence-critic/issues/40)).
+> The shield already runs. Version **0.1.5** is on PyPI. A **benchmark scorecard with an independent judge** is published on the wiki. All **38** public benchmark items now have an independent human label ([#126](https://github.com/guzino/absence-critic/pull/126), which closed [#40](https://github.com/guzino/absence-critic/issues/40)).
 
 ---
 
@@ -23,17 +23,17 @@ Do this before swapping models or adding a fancier search.
 
 Today a pass/fail check is too easy. If an answer merely mentions missing data, it passes. A one-line sticky note passes that check on the tricky questions, so it looks as good as the full helper.
 
-A graded scorecard already exists. Under an independent judge on Grok, sticky note **0.72 / 0.64** and full shield **0.88 / 0.83** (standard / hard biased). A second answering model is on [Measured results](Measured-results).
+A graded scorecard already exists. Under an independent judge on Grok, sticky note **0.72 / 0.64** and full shield **0.88 / 0.83** (standard / hard biased). A second answering model is on [Measured results](Measured-results). All 38 public benchmark items are labeled by **ovitrif** ([#126](https://github.com/guzino/absence-critic/pull/126)).
 
 Still open:
 
-- **Someone else marks the answers.** A separate small model now grades benchmark runs ([Measured results](Measured-results)); labels are still mostly the authors'. Full independence is [issue 40](https://github.com/guzino/absence-critic/issues/40).
+- **Saved gold critiques.** The train and held-out sets (15 and 4) are still mostly the authors'. A larger independent gold set is separate from the public benchmark labels.
 - **Hard questions, more than one chatbot.** Done for Grok, **`gpt-4o-mini`**, and open-weight **`llama-3.3-70b`** with a **Grok** judge ([Measured results](Measured-results), [issue 109](https://github.com/guzino/absence-critic/issues/109)).
 - **Say the sample size.** A clue from one model is fine if it is labeled as a clue.
 
 The saved rehearsal (the fixture run that scores 15 out of 15) stays a "the program still runs" check. Do not cite it as the result.
 
-[Issue 78](https://github.com/guzino/absence-critic/issues/78) asked for the graded scorecard and harder questions. Those pieces landed. The issue stays open until a live hard-question run shows the arms do not all sit on the ceiling, and until the labels are not only the authors'.
+[Issue 78](https://github.com/guzino/absence-critic/issues/78) asked for the graded scorecard and harder questions. Those pieces landed. The issue stays open until a live hard-question run shows the arms do not all sit on the ceiling.
 
 ## 2️⃣ A smaller helper, only if it earns the job
 
