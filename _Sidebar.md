@@ -1,0 +1,20 @@
+**AbsenceCritic**
+
+A second reader for chatbots.
+It looks for the winners-only mistake.
+
+[Home](Home)
+
+[How it works](How-it-works)
+
+[Try it](Try-it)
+
+[Words](Words)
+
+[What comes next](What-comes-next)
+
+---
+
+[Code on GitHub](https://github.com/guzino/absence-critic)
+
+[Design papers](https://github.com/guzino/absence-critic/tree/main/docs)
