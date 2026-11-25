@@ -82,7 +82,7 @@ The writer still never reads the notebook. The helper names the usual filter, lo
 
 Two places only, for the first try: physical products, and software screens. Not medicines.
 
-Nothing here is measured. We do not know yet if designs aimed at the gaps beat "be creative" on usefulness. The spec is [Generative AbsenceCritic](https://github.com/guzino/absence-critic/blob/main/docs/DESIGN.md). The build order is [plans/generative.md](https://github.com/guzino/absence-critic/blob/main/plans/generative.md):
+Nothing here is measured. We do not know yet if designs aimed at the gaps beat "be creative" on usefulness. The spec is [Generative AbsenceCritic](https://github.com/guzino/absence-critic/blob/plans/generative-design/docs/DESIGN.md). The build order is [plans/generative.md](https://github.com/guzino/absence-critic/blob/plans/generative-design/plans/generative.md):
 
 1. New fields and report cards that do not change today's shield.
 2. The design loop on saved rehearsals, including a brief that stays ordinary.
