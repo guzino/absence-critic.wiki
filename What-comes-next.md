@@ -12,6 +12,8 @@ The original build plan is [docs/04](https://github.com/guzino/absence-critic/bl
 | --- | --- | --- | --- |
 | ⭐ A fair scorecard | 🤖 A smaller helper, still behind the gate | 🔒 Your team's own notes | 🔍 Smarter search |
 
+The picture is the shield's remaining path. The next experiment sits beside it: **generative design**, in the section below. Same principle. A new kind of question. Not a result yet.
+
 > [!NOTE]
 > The shield already runs. Version **0.1.5** is on PyPI. A **benchmark scorecard with an independent judge** is published on the wiki. All **38** public benchmark items now have an independent human label ([#126](https://github.com/guzino/absence-critic/pull/126), which closed [#40](https://github.com/guzino/absence-critic/issues/40)).
 
@@ -68,11 +70,37 @@ If a team's notebook gets too big for word matching, the next step is a new note
 
 ---
 
+## 5️⃣ Generative design
+
+The shield looks at answers. This experiment asks the same question about things a model is asked to invent.
+
+Ask for an e-bike, a settings screen, or a chair. The model usually copies the designs that were published: the battery in the frame, the tab bar at the bottom, the four-leg plan. Those are the planes that came home.
+
+"Be creative" is a sticky note. It can surprise you. It does not remember designs that were tried and dropped, or why they died, so it cannot notice when an old reason no longer applies.
+
+The writer still never reads the notebook. The helper names the usual filter, looks up failed or abandoned work, and only then asks for a few designs in the gaps. A second check asks whether each design can be built, whether it serves the brief, and whether it invented a dead product. A plain spec, a tight constraint, or a how-to stays a normal design.
+
+Two places only, for the first try: physical products, and software screens. Not medicines.
+
+Nothing here is measured. We do not know yet if designs aimed at the gaps beat "be creative" on usefulness. The spec is [Generative AbsenceCritic](https://github.com/guzino/absence-critic/blob/main/docs/DESIGN.md). The build order is [plans/generative.md](https://github.com/guzino/absence-critic/blob/main/plans/generative.md):
+
+1. New fields and report cards that do not change today's shield.
+2. The design loop on saved rehearsals, including a brief that stays ordinary.
+3. A few public notes about real abandoned designs, each with a source. No invented products. A team's own killed projects stay private.
+4. Freeze the briefs and the success rules before any live answers.
+5. A live comparison only when someone asks: the ordinary answer, "be creative", the helper without the notebook, and the full loop.
+
+It counts as a success only if the new designs are not full of fake history, are about as buildable as the ordinary answer, are newer than that answer, and are at least as useful as "be creative." If not, we say so. A sketch is not permission to build a lapsed patent.
+
+---
+
 ## 🚫 What we will not do to look finished
 
 - One prompt that both writes and critiques.
 - Letting the writer read the notebook.
 - Inventing a failure that is not in the notes.
+- Inventing a dead product so a new design looks researched.
+- Treating a design sketch as legal clearance to build something.
 - Scraping the live web inside tests and calling that "all the failures."
 - Training the writer on the notebook so it "sounds careful."
 - Turning on a new default model because a training loss went down.
