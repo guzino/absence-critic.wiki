@@ -27,7 +27,7 @@ A graded scorecard already exists. On one model it separated them: sticky note *
 
 Still open:
 
-- **Someone else marks the answers.** The people who wrote the questions, the prompts, and the notebook also marked the test. Independent marks are **0** today. That is [issue 40](https://github.com/guzino/absence-critic/issues/40).
+- **Someone else marks the answers.** A separate small model now grades benchmark runs ([Measured results](Measured-results)); labels are still mostly the authors'. Full independence is [issue 40](https://github.com/guzino/absence-critic/issues/40).
 - **Hard questions, more than one chatbot.** Some questions hide the trap in the wording. Run those live, on more than one model. Publish the graded scores, and publish how often a plain question gets a needless warning.
 - **Say the sample size.** A clue from one model is fine if it is labeled as a clue.
 

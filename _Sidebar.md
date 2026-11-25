@@ -9,6 +9,8 @@
 
 ▶️ [Try it](Try-it)
 
+📏 [Measured results](Measured-results)
+
 📖 [Words](Words)
 
 🗺️ [What comes next](What-comes-next)

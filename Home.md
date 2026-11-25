@@ -18,6 +18,8 @@
   &nbsp;·&nbsp;
   <a href="Try-it"><strong>▶️ Try it</strong></a>
   &nbsp;·&nbsp;
+  <a href="Measured-results"><strong>📏 Measured results</strong></a>
+  &nbsp;·&nbsp;
   <a href="Words"><strong>📖 Words</strong></a>
   &nbsp;·&nbsp;
   <a href="What-comes-next"><strong>🗺️ What comes next</strong></a>
@@ -79,7 +81,7 @@ You ask: **"What works for launching a startup?"**
 
 ## 📏 What a real test showed
 
-These numbers are from **one** chatbot, `grok-4-fast-non-reasoning`, on small tests. They are clues. Run the same tests on your own model before you treat them as a grade.
+These numbers are from **one** chatbot, `grok-4-fast-non-reasoning`, on small tests. They are clues. Run the same tests on your own model before you treat them as a grade. The full tables, independent judge, and hard questions live on **[Measured results](Measured-results)**.
 
 <p align="center">
   <img alt="Left, one clean card with a check mark. Right, the same card buried under a pile of yellow sticky notes." src="https://raw.githubusercontent.com/wiki/guzino/absence-critic/images/stay-quiet.jpg" width="880">
