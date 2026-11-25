@@ -2,7 +2,7 @@
 
 Primary answering model: **`grok-4-fast-non-reasoning`**, **three** tries per question. A separate small model, `openai/gpt-4.1-mini` through OpenRouter, graded the benchmark answers. The Grok run also re-graded the same answers; the two judges agreed on pass or fail **93%** of the time and ranked the four arms the same way.
 
-A second run used **`openai/gpt-4o-mini`** on OpenRouter with the **same judge** ([#109](https://github.com/guzino/absence-critic/issues/109)).
+A second run used **`openai/gpt-4o-mini`**. A third used open-weight **`meta-llama/llama-3.3-70b-instruct`**, judged by **Grok** (a different model family). Details: [#109](https://github.com/guzino/absence-critic/issues/109).
 
 The people who wrote the questions also wrote many of the labels. Treat this as a clue, not a final grade. Details: [issue 106](https://github.com/guzino/absence-critic/issues/106) (Grok), [issue 109](https://github.com/guzino/absence-critic/issues/109) (4o-mini).
 
@@ -100,9 +100,30 @@ On this smaller model the sticky note can beat the helper on **overall** graded 
 
 Sample spread (pass rate across the three tries): sticky note **0.00**, helper **0.05**, full shield **0.03**. Saved score JSON: [`openai-gpt-4o-mini.score.json`](https://github.com/guzino/absence-critic/blob/main/eval/benchmark/artifacts/openai-gpt-4o-mini.score.json).
 
-**Caveat:** this 4o-mini run used an **OpenAI-family judge** (`gpt-4.1-mini`). That is not a cross-family re-grade. A local answering model with a different-family judge is still open.
+**Caveat:** this 4o-mini run used an **OpenAI-family judge** (`gpt-4.1-mini`). Cross-family grading is the Llama run below.
 
 Main check (regex): helper **44%**, full shield **67%**, sticky note **87%** with needless warnings on **67%** of easy samples.
+
+---
+
+## 🦙 Open-weight writer + Grok judge (`llama-3.3-70b`)
+
+Writer: **`meta-llama/llama-3.3-70b-instruct`** (OpenRouter). Judge: **`grok-4-fast-non-reasoning`** (xAI). Same 38-item benchmark, 3 tries, 456 answers. Six helper calls returned broken JSON and were recorded as arm errors.
+
+| | Sticky note | Helper, no notebook | Full shield |
+| --- | --- | --- | --- |
+| Needless warnings (controls) | **32 of 36** | **0 of 36** | **0 of 36** |
+| Pass, standard items | 0.69 | 0.90 | **0.94** |
+| Pass, hard items | 0.67 | **0.83** | **0.83** |
+| Graded warning (all biased) | 0.53 | **0.61** | **0.61** |
+| Concrete evidence | 0% | 4% | **27%** |
+| Settling data | 0.23 | **0.59** | **0.55** |
+
+The helper beats the sticky note on pass and graded score under a **different-family** judge, and stays quiet on easy questions. The notebook lifts concrete evidence on public items (**27%** vs **4%**). Private company notes: shield **6 of 8** fact hits (0.75), right entry 0.875; baseline and helper-alone **0**.
+
+Saved files: [`llama-3.3-70b.score.json`](https://github.com/guzino/absence-critic/blob/main/eval/benchmark/artifacts/llama-3.3-70b.score.json), answers JSONL beside it.
+
+Main check (regex): helper **51%**, full shield **91%**, sticky note **81%** (needless warnings on easy samples **89%**).
 
 ---
 
