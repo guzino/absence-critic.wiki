@@ -11,6 +11,8 @@
 
 📏 [Measured results](Measured-results)
 
+✨ [Examples](Examples)
+
 📖 [Words](Words)
 
 🗺️ [What comes next](What-comes-next)
