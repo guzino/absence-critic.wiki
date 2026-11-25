@@ -93,6 +93,15 @@ Same benchmark and judge, different writer ([#109](https://github.com/guzino/abs
 
 On this smaller model the sticky note can beat the helper on **overall** graded score because the helper rarely adds facts about missing cases. The full shield still wins on **hard** questions and still stays quiet on easy ones. The failure notebook helped more on public items (+0.09 rubric over helper alone) and on private company notes (**7 of 8** facts vs **8 of 8** on Grok).
 
+| Rubric piece (all biased) | Sticky note | Helper, no notebook | Full shield |
+| --- | --- | --- | --- |
+| Settling data | **0.76** | **0.53** | **0.65** |
+| Concrete evidence | 0.00 | 0.04 | **0.15** |
+
+Sample spread (pass rate across the three tries): sticky note **0.00**, helper **0.05**, full shield **0.03**. Saved score JSON: [`openai-gpt-4o-mini.score.json`](https://github.com/guzino/absence-critic/blob/main/eval/benchmark/artifacts/openai-gpt-4o-mini.score.json).
+
+**Caveat:** this 4o-mini run used an **OpenAI-family judge** (`gpt-4.1-mini`). That is not a cross-family re-grade. A local answering model with a different-family judge is still open.
+
 Main check (regex): helper **44%**, full shield **67%**, sticky note **87%** with needless warnings on **67%** of easy samples.
 
 ---

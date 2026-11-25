@@ -23,7 +23,7 @@ Do this before swapping models or adding a fancier search.
 
 Today a pass/fail check is too easy. If an answer merely mentions missing data, it passes. A one-line sticky note passes that check on the tricky questions, so it looks as good as the full helper.
 
-A graded scorecard already exists. On one model it separated them: sticky note **0.58**, helper **0.78**. That was one chatbot and a small set.
+A graded scorecard already exists. Under an independent judge on Grok, sticky note **0.72 / 0.64** and full shield **0.88 / 0.83** (standard / hard biased). A second answering model is on [Measured results](Measured-results).
 
 Still open:
 
