@@ -13,7 +13,7 @@ The original build plan is [docs/04](https://github.com/guzino/absence-critic/bl
 | ⭐ A fair scorecard | 🤖 A smaller helper, still behind the gate | 🔒 Your team's own notes | 🔍 Smarter search |
 
 > [!NOTE]
-> The shield already runs. Version 0.1.3 is an early release. The tools exist. A fair public score does not, yet.
+> The shield already runs. Version **0.1.4** is on PyPI. A **benchmark scorecard with an independent judge** is published on the wiki; **independent human labels** are still open ([#40](https://github.com/guzino/absence-critic/issues/40)).
 
 ---
 

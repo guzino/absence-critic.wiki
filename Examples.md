@@ -112,8 +112,8 @@ The full shield stays quiet. The helper **without** a notebook still added a sur
 python -m absencecritic "What works for launching a startup?"
 
 # Benchmark arm comparison
-python eval/benchmark/run.py --provider openai --samples 1
-python eval/benchmark/score.py --judge openai --answers answers.jsonl
+python eval/benchmark/run.py --provider openai --samples 3 --out bench.jsonl
+python eval/benchmark/score.py --judge openai --answers bench.jsonl
 
 # Team notebook trial (fixture = no key)
 python eval/org_store/run.py

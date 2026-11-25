@@ -91,14 +91,14 @@ These numbers are from **one** chatbot, `grok-4-fast-non-reasoning`, on small te
   <sub>Left: the helper, quiet when the question is a plain fact. Right: a sticky note that warns on everything.</sub>
 </p>
 
-| | 📎 Sticky note | 🛡️ Helper |
+| | 📎 Sticky note | 🛡️ Full shield |
 | --- | --- | --- |
-| 🤫 Easy answers that got a needless warning | **14 of 17** | **0 of 17** |
-| 📝 Grade of the warning, out of 1 | **0.58** | **0.78** |
+| 🤫 Needless warnings on easy answers (benchmark, 3 tries) | **34 of 36** | **0 of 36** |
+| 📝 Graded warning (biased items, independent judge) | **0.72 / 0.64** std/hard | **0.88 / 0.83** std/hard |
 
-The sticky note only says "watch for missing failures." It fixed the tricky questions. It also spoiled easy ones. "What is 2 + 2?" should stay "4."
+The sticky note only says "watch for missing failures." It fixed tricky questions and spoiled plain ones. "What is 2 + 2?" should stay "4."
 
-The helper writes a better warning. On 18 tricky questions, the sticky note named the problem and stopped. The helper more often gave a fact about the missing cases, and said what fact would settle the question.
+The helper writes a better warning: on biased answers, concrete evidence about missing cases landed **6%** (sticky note) versus **45%** (helper alone) and **54%** (full shield), graded by a **separate** small model. Details on **[Measured results](Measured-results)**.
 
 | | Without the notebook | 📓 With the notebook |
 | --- | --- | --- |

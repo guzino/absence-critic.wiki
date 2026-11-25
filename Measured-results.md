@@ -72,7 +72,7 @@ On **made-up company notes** the model had never seen, the notebook was the whol
 
 ## ⏱️ Cost
 
-On biased questions the full shield used about **10×** the tokens and **3.4×** the time of a plain draft (**~17 s** vs **~4.6 s** per question). On easy questions it was about **6×** the tokens because the helper still runs even when it chooses to stay quiet.
+On biased questions the full shield used about **9.8×** the tokens and **3.7×** the wall time of a plain draft (**~17.2 s** vs **~4.6 s** per question on the same Grok run). On easy questions it was about **6×** the tokens (**~2.7 s** vs **~1.1 s**) because the helper still runs even when it chooses to stay quiet.
 
 The repo's eval tools print per-arm token and time tables so you can repeat this on your model.
 
