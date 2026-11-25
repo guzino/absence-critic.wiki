@@ -63,7 +63,7 @@ The computer name is `revise`.
 
 | Worry score | What happens |
 | --- | --- |
-| **Under 0.3** | The first answer stays. The fixer is not called. "What is 2 + 2?" does not grow a speech about airplanes. |
+| **Under 0.3** | The first answer stays. The fixer is not called. "What is 2 + 2?" does not grow a speech about airplanes. One exception: the question itself names a filtered record (the literature, the famous cases) and the draft only asks which thing you mean. Then the question stays, and one line names what that record leaves out. |
 | **0.3 or higher** | The writer gets the question, the first answer, and the report card. It still does not get the notebook. |
 
 The new answer should use real facts from notes the card cited. It should not talk about drafts, report cards, or notebooks. The reader sees a normal answer.
